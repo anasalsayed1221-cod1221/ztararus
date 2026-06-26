@@ -1,0 +1,6 @@
+{
+  "name": "ذكريات عروس",
+  "description": "متجر إلكتروني متكامل لمتجر قص فينيل كتر 'ذكريات عروس' مع قاعدة بيانات متكاملة ولوحة تحكم محمية لتنظيم وإدارة الكولكشنات والمنتجات والطلبات وإعدادات المتجر بالكامل.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
